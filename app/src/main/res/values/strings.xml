@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MeshChat</string>
+    <string name="nav_radar">Radar</string>
+    <string name="nav_chats">Chats</string>
+    <string name="nav_share">Share App</string>
+</resources>

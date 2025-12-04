@@ -1,0 +1,2 @@
+-keep class com.meshchat.data.local.entities.** { *; }
+-keep class com.meshchat.domain.model.** { *; }
